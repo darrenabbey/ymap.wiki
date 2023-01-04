@@ -14,14 +14,12 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - 2.1.0
   2. [samtools](http://samtools.sourceforge.net) - 0.1.18
   3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
-  4. [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - 0.10.1
-    1. On Mac: note that the executable itself is under the /Contents/Resources/Java directory.
-    2. On Mac: version 0.10.1 doesn’t have execute permissions on the fastqc executable, so make sure to chmod +x it.
-  5. [GATK](https://www.broadinstitute.org/gatk/) - 2.8 - needs to be built from source (as old binaries are not available). Get the repo from github, check out the 2.8 tag, install ant, go to the GATK directory in the terminal, and run ‘ant clean dist’.
-  6. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
-  7. [Seqtk](https://github.com/lh3/seqtk) - run ‘make’ in the source code directory.
-  8. [Numpy](http://www.numpy.org) - 1.8.0
-  9. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+  4. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
+  5. [Seqtk](https://github.com/lh3/seqtk) - run ‘make’ in the source code directory.
+  6. [Numpy](http://www.numpy.org) - 1.8.0
+  7. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+  8. [Abra2](https://github.com/mozack/abra2) - v2.24
+
 9. Update [local_installed_programs.sh](../local_installed_programs.sh) to point to the above software.
 10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
   1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
