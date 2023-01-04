@@ -11,14 +11,14 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 6. Similarly to the ‘users’ directory, set the group of the ‘bugtracker’ directory to _www and give it g+w permissions. Delete the bugs.txt file in that directory, if it exists.
 7. Do the same for the ‘completion_times.log’ file in the root ymap directory.
 8. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
-  1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) - 2.1.0
-  2. [samtools](http://samtools.sourceforge.net) - 0.1.18
-  3. [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - 7 (for GATK) and 6 (for FastQC and Picard tools)
-  4. [Picard tools](http://broadinstitute.github.io/picard/index.html) - 1.105 - needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
+  1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
+  2. [samtools](http://samtools.sourceforge.net) 0.1.18: 
+  3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
+  4. [Picard tools](http://broadinstitute.github.io/picard/index.html) 1.105: Needs to be built from source, AND requires Java 6. In the Picard directory, run: ant -Djava6.home=/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home  -lib lib/ant package-commands
   5. [Seqtk](https://github.com/lh3/seqtk) - run ‘make’ in the source code directory.
-  6. [Numpy](http://www.numpy.org) - 1.8.0
-  7. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-  8. [Abra2](https://github.com/mozack/abra2) - 2.24 - abra2-2.24.jar is current most up-to-date version. This jar file is missing a file "libAbra.so". The missing file can be found in abra2-2.23.jar file.
+  6. [Numpy](http://www.numpy.org) 1.8.0:
+  7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+  8. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
 
 9. Update [local_installed_programs.sh](../local_installed_programs.sh) to point to the above software.
 10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
