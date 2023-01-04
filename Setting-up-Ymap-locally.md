@@ -18,7 +18,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   5. [Seqtk](https://github.com/lh3/seqtk) - run ‘make’ in the source code directory.
   6. [Numpy](http://www.numpy.org) - 1.8.0
   7. [PyPy](http://pypy.org) - 2.5 - optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-  8. [Abra2](https://github.com/mozack/abra2) - v2.24
+  8. [Abra2](https://github.com/mozack/abra2) - 2.24 - abra2-2.24.jar is current most up-to-date version. This jar file is missing a file "libAbra.so". The missing file can be found in abra2-2.23.jar file.
 
 9. Update [local_installed_programs.sh](../local_installed_programs.sh) to point to the above software.
 10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
