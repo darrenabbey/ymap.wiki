@@ -9,17 +9,15 @@ Below is a sample for the file:
 	userProgramsLocation="/Users/bermanlab/dev/ymap-software/";
 
 	bowtie2Directory=$userProgramsLocation"bowtie2-2.1.0/";
-	picardDirectory=$userProgramsLocation"picard-1.105/dist/";
-	fastqcDirectory=$userProgramsLocation"FastQC.app/Contents/Resources/Java/";
-	gatkDirectory="/Users/bermanlab/dev/gatk-protected/dist/";
 	java7Directory="/Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home/jre/bin/";
+	picardDirectory=$userProgramsLocation"picard-1.105/dist/";
 	seqtkDirectory="/Users/bermanlab/dev/seqtk/";
 
-	samtools_exec=$userProgramsLocation"samtools-0.1.18/samtools"
+	samtools_exec="/usr/local/bin/samtools"
 	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab"
 
 	# Can be used to run PyPy (or any other Python implementation) instead of
-	# CPython for sripts that support it:
+	# CPython for scripts that support it:
 	python_exec="/usr/local/bin/pypy"
 
 Explanations for the variables:
