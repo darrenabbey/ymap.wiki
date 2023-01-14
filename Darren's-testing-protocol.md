@@ -4,13 +4,13 @@ Where "different selections for bias corrections" is specified, the default bias
 
 Note that some projects have dependencies as follows:
 
-* 4 -> 2b
-* 11 -> 10
-* 12 -> 10
-* 13 -> 10
-* 14 -> 10
-* 13 -> 8 -> 6 -> 4 -> 2b
-* 14 -> 9 -> 7 -> 4 -> 2b
+* 4 -> 3
+* 12 -> 11
+* 13 -> 11
+* 14 -> 11
+* 15 -> 11
+* 14 -> 9 -> 7 -> 5 -> 3
+* 15 -> 10 -> 8 -> 5 -> 3
 
 ***
 
@@ -33,7 +33,7 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 # The WGseq module
 
-## Project 2a: Illustrate CNV estimates and SNP density in parental dataset.
+## Project 2: Illustrate CNV estimates and SNP density in parental dataset.
 
 Dataset Name: test_WGseq_SC5314-s  
 Ploidy of experiment: 2.0  
@@ -48,9 +48,9 @@ Parental strain: [This strain is parental type]
 
 Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
 
-![Project 2a expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
+![Project 2 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
-## Project 2b: Illustrate CNV estimates and SNP density in parental dataset.
+## Project 3: Illustrate CNV estimates and SNP density in parental dataset.
 
 Dataset Name: test_WGseq_SC5314-p
 Ploidy of experiment: 2.0  
@@ -65,9 +65,9 @@ Parental strain: [This strain is parental type]
 
 Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
 
-![Project 2b expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
+![Project 3 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
-## Project 3: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
+## Project 4: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
 
 Dataset Name: test_WGseq_12353  
 Ploidy of experiment: 1.0  
@@ -82,11 +82,11 @@ Parental strain: [This strain is parental type]
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 3 expected output.](https://farm8.staticflickr.com/7644/16564698457_f4d3873fd6_b.jpg)
+![Project 4 expected output.](https://farm8.staticflickr.com/7644/16564698457_f4d3873fd6_b.jpg)
 
-## Project 4: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
+## Project 5: Illustrate CNV estimates and SNP density changes in haploid derived from SC5314.
 
-Dependencies: [Project 2]
+Dependencies: [Project 3]
 
 Dataset Name: test_WGseq_12353_vs_SC5314  
 Ploidy of experiment: 1.0  
@@ -101,9 +101,9 @@ Parental strain: test_WGseq_SC5314
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 4 expected output.](https://farm8.staticflickr.com/7641/16582795148_38afa3442e_b.jpg)
+![Project 5 expected output.](https://farm8.staticflickr.com/7641/16582795148_38afa3442e_b.jpg)
 
-## Project 5: Illustrate CNV estimates and SNP density changes vs hapmap for SC5314.
+## Project 6: Illustrate CNV estimates and SNP density changes vs hapmap for SC5314.
 
 Dataset Name: test_WGseq_12353_vs_SC5314Hapmap  
 Ploidy of experiment: 1.0  
@@ -117,11 +117,11 @@ Haplotype map: C_albicans_SC5314_A21-s02-m09-r07
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 5 expected output.](https://farm8.staticflickr.com/7622/16582795308_481c964b3f_b.jpg)
+![Project 6 expected output.](https://farm8.staticflickr.com/7622/16582795308_481c964b3f_b.jpg)
 
-## Project 6: Generate novel haplotype map 1
+## Project 7: Generate novel haplotype map 1
 
-Dependencies: [Project 4][Project 2]
+Dependencies: [Project 5][Project 3]
 
 Hapmap Name: test_hapmap_1  
 Reference Diploid Genome: C_albicans_SC5314_vA21-s02-m-09-r07  
@@ -137,7 +137,7 @@ Select colors for each homolog in test_hapmap_1. Choose 'green' and 'dark orange
 
 Select “Finalize haplotype map.” button once it appears.
 
-## Project 7: Generate novel haplotype map 2.
+## Project 8: Generate novel haplotype map 2.
 
 Dependencies: [Project 4][Project 2]
 
@@ -163,7 +163,7 @@ Define second third of chr5 as ‘b’.
 
 Select “Finalize haplotype map.” button once it appears.
 
-## Project 8: Test novel haplotype map 1.
+## Project 9: Test novel haplotype map 1.
 
 Dependencies: [Project 6][Project 4][Project 2]
 
@@ -179,12 +179,11 @@ Haplotype map: test_hapmap_1
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
+![Project 9 expected output.](https://farm8.staticflickr.com/7607/16791930661_657bf3d860_b.jpg)
 
-![Project 8 expected output.](https://farm8.staticflickr.com/7607/16791930661_657bf3d860_b.jpg)
+## Project 10: Test novel haplotype map 2.
 
-## Project 9: Test novel haplotype map 2.
-
-Dependencies: [Project 7][Project 4][Project 2]
+Dependencies: [Project 8][Project 5][Project 3]
 
 Dataset Name: test_WGseq_12353_vs_hapmap_2  
 Ploidy of experiment: 1.0  
@@ -198,13 +197,13 @@ Haplotype map: test_hapmap_2
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
-![Project 9 expected output.](https://farm8.staticflickr.com/7646/16585775007_6538fab96a_b.jpg)
+![Project 10 expected output.](https://farm8.staticflickr.com/7646/16585775007_6538fab96a_b.jpg)
 
 ***
 
 # The ddRADseq module
 
-## Project 10: setup reference dataset for normalization.
+## Project 11: setup reference dataset for normalization.
 
 Dataset Name: test_ddRADseq_SC5314  
 Ploidy of experiment: 2.0  
@@ -219,11 +218,11 @@ Parental strain: [This strain is parental type]
 
 Load ddRADseq TXT formatted data file for reference strain SC5314.
 
-![Project 10 expected output.](https://farm8.staticflickr.com/7282/16563093517_230747bbe7_b.jpg)
+![Project 11 expected output.](https://farm8.staticflickr.com/7282/16563093517_230747bbe7_b.jpg)
 
-## Project 11: examine corrected CNV estimates and LOH vs parent dataset.
+## Project 12: examine corrected CNV estimates and LOH vs parent dataset.
 
-Dependencies: [Project 10]
+Dependencies: [Project 11]
 
 Dataset Name: test_ddRADseq_11461_vs_SC5314  
 Ploidy of experiment: 2.0  
@@ -238,11 +237,11 @@ Parental strain: test_ddRADseq_SC5314
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
-![Project 11 expected output.](https://farm9.staticflickr.com/8612/16769209171_d9e1638c6b_b.jpg)
+![Project 12 expected output.](https://farm9.staticflickr.com/8612/16769209171_d9e1638c6b_b.jpg)
 
-## Project 12: examine corrected CNV estimates and LOH vs SC5314 haplotype map.
+## Project 13: examine corrected CNV estimates and LOH vs SC5314 haplotype map.
 
-Dependencies: [Project 10]
+Dependencies: [Project 11]
 
 Dataset Name: test_ddRADseq_11461_vs_SC5314_and_hapmap  
 Ploidy of experiment: 2.0  
@@ -257,11 +256,11 @@ Parental strain: test_ddRADseq_SC5314
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
-![Project 12 expected output.](https://farm9.staticflickr.com/8752/16771568011_d8d2866599_b.jpg)
+![Project 13 expected output.](https://farm9.staticflickr.com/8752/16771568011_d8d2866599_b.jpg)
 
-## Project 13: examine corrected CNV estimates and LOH vs. novel haplotype map 1.
+## Project 14: examine corrected CNV estimates and LOH vs. novel haplotype map 1.
 
-Dependencies: [Project 8][Project 6][Project 4][Project 2]; [Project 10]
+Dependencies: [Project 9][Project 7][Project 5][Project 3]; [Project 11]
 
 Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
 Ploidy of experiment: 2.0  
@@ -276,11 +275,11 @@ Parental strain: test_ddRADseq_SC5314
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
-![Project 13 expected output.](https://farm8.staticflickr.com/7623/16606920919_7e244e49e6_b.jpg)
+![Project 14 expected output.](https://farm8.staticflickr.com/7623/16606920919_7e244e49e6_b.jpg)
 
-## Project 14: examine corrected CNV estimates and LOH vs. novel haplotype map 2.
+## Project 15: examine corrected CNV estimates and LOH vs. novel haplotype map 2.
 
-Dependencies: [Project 9][Project 7][Project 4][Project 2]; [Project 10]
+Dependencies: [Project 10][Project 8][Project 5][Project 3]; [Project 11]
 
 Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
 Ploidy of experiment: 2.0  
@@ -295,9 +294,9 @@ Parental strain: test_ddRADseq_SC5314
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
 
-![Project 14 expected output.](https://farm8.staticflickr.com/7621/16603665540_2291410db4_b.jpg)
+![Project 15 expected output.](https://farm8.staticflickr.com/7621/16603665540_2291410db4_b.jpg)
 
-## 'Project' 15: Check user-interface visualization of projects.
+## 'Project' 16: Check user-interface visualization of projects.
 
 Dependencies: Any user-installed project and any system-installed project.
 
