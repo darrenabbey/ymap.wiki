@@ -267,7 +267,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 9][Project 7][Project 5][Project 3]; [Project 11]
 
-Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap**  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-1**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
 Generate figure with annotations: **Yes**  
@@ -286,7 +286,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 10][Project 8][Project 5][Project 3]; [Project 11]
 
-Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap**  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-2**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
 Generate figure with annotations: **Yes**  
