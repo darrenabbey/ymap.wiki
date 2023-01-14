@@ -163,8 +163,8 @@ Next strain: **test_WGseq_12353_vs_SC5314**
 
 Define chr3 as all ‘a’.  
 Define chr4 as all ‘b’.  
-Define first third of chr5 as ‘a’.  
-Define second third of chr5 as ‘b’.  
+Define first third (1..396976) of chr5 as ‘a’.  
+Define second third (396977..793953) of chr5 as ‘b’.  
 
 Select “Finalize haplotype map.” button once it appears.
 
