@@ -182,7 +182,7 @@ Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**
 Haplotype map: **test_hapmap_1**  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ![Project 9 expected output.](https://farm8.staticflickr.com/7607/16791930661_657bf3d860_b.jpg)
 
@@ -195,12 +195,12 @@ Ploidy of experiment: **1.0**
 Baseline ploidy: **1.0**  
 Generate figure with annotations: **Yes**  
 Data type: **Whole Genome NGS**  
-Read type: **"paired-end reads”**  
+Read type: **"single-end reads”**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
 Haplotype map: **test_hapmap_2**  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+Load one sequence file when prompted. This file should represent sequencing data from haploid YJB12353.
 
 ![Project 10 expected output.](https://farm8.staticflickr.com/7646/16585775007_6538fab96a_b.jpg)
 
