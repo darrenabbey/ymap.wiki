@@ -301,8 +301,20 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ![Project 15 expected output.](https://farm8.staticflickr.com/7621/16603665540_2291410db4_b.jpg)
 
-## 'Project' 16: Check user-interface visualization of projects.
+## Project 16: Check user-interface visualization of projects.
 
-Dependencies: Any user-installed project and any system-installed project.
+Dependencies: Any one user-installed project **and** any one system-installed project.
 
 Confirm that both projects are displayed in the lower active-area and that both appear to have buttons available for all the different sub-figures associated with the project.
+
+## Project 17: Install novel genome.
+
+Dependencies: none.
+
+Install FASTA file for novel genome. Confirm 
+
+## Project 18: Install WGseq data associated with novel genome.
+
+Dependencies: [Project 17].
+
+Details to be determined...
