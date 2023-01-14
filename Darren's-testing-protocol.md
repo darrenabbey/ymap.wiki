@@ -9,8 +9,8 @@ Note that some projects have dependencies as follows:
 * 12 -> 10
 * 13 -> 10
 * 14 -> 10
-* 13 -> 8 -> 6 -> 4 -> 2
-* 14 -> 9 -> 7 -> 4 -> 2
+* 13 -> 8 -> 6 -> 4 -> 2b
+* 14 -> 9 -> 7 -> 4 -> 2b
 
 ***
 
