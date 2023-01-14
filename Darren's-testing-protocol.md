@@ -46,7 +46,7 @@ Haplotype map: [none defined]
 Parental strain: [This strain is parental type]  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
+Load one sequence file when prompted. This file should represent sequencing data from SC5314.
 
 ![Project 2 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
@@ -63,7 +63,7 @@ Haplotype map: [none defined]
 Parental strain: [This strain is parental type]  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
+Load two sequence files when prompted. These files should represent sequencing data from SC5314.
 
 ![Project 3 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
@@ -74,7 +74,7 @@ Ploidy of experiment: 1.0
 Baseline ploidy: 1.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: ["single-end reads” or "paired-end reads”]  
+Read type: "paired-end reads” 
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: [This strain is parental type]  
@@ -93,7 +93,7 @@ Ploidy of experiment: 1.0
 Baseline ploidy: 1.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: ["single-end reads” or "paired-end reads”]  
+Read type: "paired-end reads”
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: test_WGseq_SC5314  
