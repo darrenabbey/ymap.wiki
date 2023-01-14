@@ -7,6 +7,8 @@ Note that some projects have dependencies as follows:
 * 4 -> 3
 * 7 -> 5 -> 3
 * 8 -> 5 -> 3
+* 9 -> 7 -> 5 -> 3
+* 10 -> 8 -> 5 -> 3
 * 12 -> 11
 * 13 -> 11
 * 14 -> 11
@@ -167,7 +169,7 @@ Select “Finalize haplotype map.” button once it appears.
 
 ## Project 9: Test novel haplotype map 1.
 
-Dependencies: [Project 6][Project 4][Project 2]
+Dependencies: [Project 7][Project 5][Project 3]
 
 Dataset Name: **test_WGseq_12353_vs_hapmap_1**  
 Ploidy of experiment: **1.0**  
