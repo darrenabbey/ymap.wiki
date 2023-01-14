@@ -18,11 +18,11 @@ Note that some projects have dependencies as follows:
 
 ## Project 1
 
-Dataset Name: test_SnpCghArray_Ss2  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: SnpCgh microarray  
+Dataset Name: **test_SnpCghArray_Ss2**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **SnpCgh microarray**  
 [Different selections for bias corrections.]  
 
 Select "Add SnpCgh array data…” button and choose an array dataset.  The specific dataset isn’t important for general testing.
@@ -35,15 +35,15 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 ## Project 2: Illustrate CNV estimates & SNP density in parental dataset, single-end reads.
 
-Dataset Name: test_WGseq_SC5314-s  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: "single-end reads”  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: [This strain is parental type]  
+Dataset Name: **test_WGseq_SC5314-s**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"single-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **[This strain is parental type]**  
 [Different selections for bias corrections.]  
 
 Load one sequence file when prompted. This file should represent sequencing data from SC5314.
@@ -52,15 +52,15 @@ Load one sequence file when prompted. This file should represent sequencing data
 
 ## Project 3: Illustrate CNV estimates & SNP density in parental dataset, paired-end reads.
 
-Dataset Name: test_WGseq_SC5314-p
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: "paired-end reads”  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: [This strain is parental type]  
+Dataset Name: **test_WGseq_SC5314-p**
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **[This strain is parental type]**  
 [Different selections for bias corrections.]  
 
 Load two sequence files when prompted. These files should represent sequencing data from SC5314.
@@ -69,18 +69,18 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 ## Project 4: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
 
-Dataset Name: test_WGseq_12353  
-Ploidy of experiment: 1.0  
-Baseline ploidy: 1.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: "paired-end reads”  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: [This strain is parental type]  
+Dataset Name: **test_WGseq_12353**  
+Ploidy of experiment: **1.0**  
+Baseline ploidy: **1.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **[This strain is parental type]**  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ![Project 4 expected output.](https://farm8.staticflickr.com/7644/16564698457_f4d3873fd6_b.jpg)
 
@@ -88,34 +88,34 @@ Load one or two sequence files when prompted. These files should represent seque
 
 Dependencies: [Project 3]
 
-Dataset Name: test_WGseq_12353_vs_SC5314  
-Ploidy of experiment: 1.0  
-Baseline ploidy: 1.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: "paired-end reads”  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: test_WGseq_SC5314  
+Dataset Name: **test_WGseq_12353_vs_SC5314**  
+Ploidy of experiment: **1.0**  
+Baseline ploidy: **1.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **test_WGseq_SC5314-p**  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ![Project 5 expected output.](https://farm8.staticflickr.com/7641/16582795148_38afa3442e_b.jpg)
 
 ## Project 6: Illustrate CNV estimates and SNP density changes vs hapmap for SC5314.
 
-Dataset Name: test_WGseq_12353_vs_SC5314Hapmap  
-Ploidy of experiment: 1.0  
-Baseline ploidy: 1.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: ["single-end reads” or "paired-end reads”]  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: C_albicans_SC5314_A21-s02-m09-r07  
+Dataset Name: **test_WGseq_12353_vs_SC5314Hapmap**  
+Ploidy of experiment: **1.0**  
+Baseline ploidy: **1.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **C_albicans_SC5314_A21-s02-m09-r07**  
 [Different selections for bias corrections.]  
 
-Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
+Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
 
 ![Project 6 expected output.](https://farm8.staticflickr.com/7622/16582795308_481c964b3f_b.jpg)
 
@@ -123,11 +123,11 @@ Load one or two sequence files when prompted. These files should represent seque
 
 Dependencies: [Project 5][Project 3]
 
-Hapmap Name: test_hapmap_1  
-Reference Diploid Genome: C_albicans_SC5314_vA21-s02-m-09-r07  
-Construct a hapmap from [one diploid] strains.  
-Parental strain: test_WGseq_SC5314  
-First strain: test_WGseq_12353_vs_SC5314  
+Hapmap Name: **test_hapmap_1**  
+Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
+Construct a hapmap from **[one diploid]** strains.  
+Parental strain: **test_WGseq_SC5314-p**  
+First strain: **test_WGseq_12353_vs_SC5314**  
 
 Define chr1 as all ‘a’.  
 Define chr2 as all ‘b’  
@@ -141,11 +141,11 @@ Select “Finalize haplotype map.” button once it appears.
 
 Dependencies: [Project 4][Project 2]
 
-Hapmap Name: test_hapmap_2  
-Reference Diploid Genome: C_albicans_SC5314_vA21-s02-m-09-r07  
-Construct a hapmap from [one diploid] strains.  
-Parental strain: test_WGseq_SC5314  
-First strain: test_WGseq_12353_vs_SC5314  
+Hapmap Name: **test_hapmap_2**  
+Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
+Construct a hapmap from **[one diploid]** strains.  
+Parental strain: **test_WGseq_SC5314-p**  
+First strain: **test_WGseq_12353_vs_SC5314**  
 
 Define chr1 as all ‘a’.  
 Define chr2 as all ‘b’.  
@@ -154,7 +154,7 @@ Select colors you for each homolog in test_hapmap_2. Choose 'blue' and 'yellow' 
 
 Select “Add haplotype entry...” button once it appears.
 
-Next strain: test_WGseq_12353_vs_SC5314
+Next strain: **test_WGseq_12353_vs_SC5314**
 
 Define chr3 as all ‘a’.  
 Define chr4 as all ‘b’.  
@@ -167,14 +167,14 @@ Select “Finalize haplotype map.” button once it appears.
 
 Dependencies: [Project 6][Project 4][Project 2]
 
-Dataset Name: test_WGseq_12353_vs_hapmap_1  
-Ploidy of experiment: 1.0  
-Baseline ploidy: 1.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: ["single-end reads” or "paired-end reads”]  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: test_hapmap_1  
+Dataset Name: **test_WGseq_12353_vs_hapmap_1**  
+Ploidy of experiment: **1.0**  
+Baseline ploidy: **1.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **test_hapmap_1**  
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
@@ -185,14 +185,14 @@ Load one or two sequence files when prompted. These files should represent seque
 
 Dependencies: [Project 8][Project 5][Project 3]
 
-Dataset Name: test_WGseq_12353_vs_hapmap_2  
-Ploidy of experiment: 1.0  
-Baseline ploidy: 1.0  
-Generate figure with annotations: Yes  
-Data type: Whole Genome NGS  
-Read type: ["single-end reads” or "paired-end reads”]  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: test_hapmap_2  
+Dataset Name: **test_WGseq_12353_vs_hapmap_2**  
+Ploidy of experiment: **1.0**  
+Baseline ploidy: **1.0**  
+Generate figure with annotations: **Yes**  
+Data type: **Whole Genome NGS**  
+Read type: **"paired-end reads”**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **test_hapmap_2**  
 [Different selections for bias corrections.]  
 
 Load one or two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
@@ -205,15 +205,15 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ## Project 11: setup reference dataset for normalization.
 
-Dataset Name: test_ddRADseq_SC5314  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: ddRADseq  
-Read type: TXT file  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: [This strain is parental type]  
+Dataset Name: **test_ddRADseq_SC5314**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **ddRADseq**  
+Read type: **TXT file**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **[This strain is parental type]**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for reference strain SC5314.
@@ -224,15 +224,15 @@ Load ddRADseq TXT formatted data file for reference strain SC5314.
 
 Dependencies: [Project 11]
 
-Dataset Name: test_ddRADseq_11461_vs_SC5314  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: ddRADseq  
-Read type: TXT file  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: [none defined]  
-Parental strain: test_ddRADseq_SC5314  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **ddRADseq**  
+Read type: **TXT file**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **[none defined]**  
+Parental strain: **test_ddRADseq_SC5314**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
@@ -243,15 +243,15 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 11]
 
-Dataset Name: test_ddRADseq_11461_vs_SC5314_and_hapmap  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: ddRADseq  
-Read type: TXT file  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: C_albicans_SC5314_A21-s02-m09-r07  
-Parental strain: test_ddRADseq_SC5314  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_hapmap**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **ddRADseq**  
+Read type: **TXT file**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **C_albicans_SC5314_A21-s02-m09-r07**  
+Parental strain: **test_ddRADseq_SC5314**  
 [Different selections for bias corrections.]
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
@@ -262,15 +262,15 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 9][Project 7][Project 5][Project 3]; [Project 11]
 
-Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: ddRADseq  
-Read type: TXT file  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: test_hapmap1  
-Parental strain: test_ddRADseq_SC5314  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **ddRADseq**  
+Read type: **TXT file**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r0**7  
+Haplotype map: **test_hapmap1**  
+Parental strain: **test_ddRADseq_SC5314**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
@@ -281,15 +281,15 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 10][Project 8][Project 5][Project 3]; [Project 11]
 
-Dataset Name: test_ddRADseq_11461_vs_SC5314_and_novelHapmap  
-Ploidy of experiment: 2.0  
-Baseline ploidy: 2.0  
-Generate figure with annotations: Yes  
-Data type: ddRADseq  
-Read type: TXT file  
-Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
-Haplotype map: test_hapmap2  
-Parental strain: test_ddRADseq_SC5314  
+Dataset Name: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap**  
+Ploidy of experiment: **2.0**  
+Baseline ploidy: **2.0**  
+Generate figure with annotations: **Yes**  
+Data type: **ddRADseq**  
+Read type: **TXT file**  
+Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
+Haplotype map: **test_hapmap2**  
+Parental strain: **test_ddRADseq_SC5314**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
