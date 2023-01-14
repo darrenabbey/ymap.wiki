@@ -57,7 +57,7 @@ Ploidy of experiment: 2.0
 Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: "paired-end reads”
+Read type: "paired-end reads”  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: [This strain is parental type]  
@@ -74,7 +74,7 @@ Ploidy of experiment: 1.0
 Baseline ploidy: 1.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: "paired-end reads” 
+Read type: "paired-end reads”  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: [This strain is parental type]  
@@ -93,7 +93,7 @@ Ploidy of experiment: 1.0
 Baseline ploidy: 1.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: "paired-end reads”
+Read type: "paired-end reads”  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: test_WGseq_SC5314  
