@@ -153,7 +153,8 @@ First strain: **test_WGseq_12353_vs_SC5314**
 
 Define chr1 as all ‘a’.  
 Define chr2 as all ‘b’.  
-Define chrR as half ‘a’ and half ‘b’.  
+Define first half (1..1143195) of chrR as ‘a’.  
+Define second half (1143196..2286390) of chrR as ‘b’  
 Select colors you for each homolog in test_hapmap_2. Choose 'blue' and 'yellow' to match example outputs.  
 
 Select “Add haplotype entry...” button once it appears.
