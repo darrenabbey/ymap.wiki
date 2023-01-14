@@ -5,6 +5,8 @@ Where "different selections for bias corrections" is specified, the default bias
 Note that some projects have dependencies as follows:
 
 * 4 -> 3
+* 7 -> 5 -> 3
+* 8 -> 5 -> 3
 * 12 -> 11
 * 13 -> 11
 * 14 -> 11
@@ -139,7 +141,7 @@ Select “Finalize haplotype map.” button once it appears.
 
 ## Project 8: Generate novel haplotype map 2.
 
-Dependencies: [Project 4][Project 2]
+Dependencies: [Project 5][Project 3]
 
 Hapmap Name: **test_hapmap_2**  
 Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
