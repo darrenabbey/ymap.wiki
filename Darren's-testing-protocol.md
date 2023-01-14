@@ -33,14 +33,14 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 # The WGseq module
 
-## Project 2: Illustrate CNV estimates and SNP density in parental dataset.
+## Project 2a: Illustrate CNV estimates and SNP density in parental dataset.
 
 Dataset Name: test_WGseq_SC5314  
 Ploidy of experiment: 2.0  
 Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: "single-end reads” or "paired-end reads”  
+Read type: "single-end reads”
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: [This strain is parental type]  
@@ -48,7 +48,24 @@ Parental strain: [This strain is parental type]
 
 Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
 
-![Project 2 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
+![Project 2a expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
+
+## Project 2b: Illustrate CNV estimates and SNP density in parental dataset.
+
+Dataset Name: test_WGseq_SC5314  
+Ploidy of experiment: 2.0  
+Baseline ploidy: 2.0  
+Generate figure with annotations: Yes  
+Data type: Whole Genome NGS  
+Read type: "paired-end reads”
+Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
+Haplotype map: [none defined]  
+Parental strain: [This strain is parental type]  
+[Different selections for bias corrections.]  
+
+Load one or two sequence files when prompted. These files should represent sequencing data from SC5314.
+
+![Project 2b expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
 ## Project 3: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
 
