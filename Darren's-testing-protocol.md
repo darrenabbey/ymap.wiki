@@ -33,7 +33,7 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 # The WGseq module
 
-## Project 2: Illustrate CNV estimates and SNP density in parental dataset.
+## Project 2: Illustrate CNV estimates & SNP density in parental dataset, single-end reads.
 
 Dataset Name: test_WGseq_SC5314-s  
 Ploidy of experiment: 2.0  
@@ -50,7 +50,7 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ![Project 2 expected output.](https://farm9.staticflickr.com/8613/16582969770_4d5a31a941_b.jpg)
 
-## Project 3: Illustrate CNV estimates and SNP density in parental dataset.
+## Project 3: Illustrate CNV estimates & SNP density in parental dataset, paired-end reads.
 
 Dataset Name: test_WGseq_SC5314-p
 Ploidy of experiment: 2.0  
