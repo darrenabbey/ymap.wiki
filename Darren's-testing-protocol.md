@@ -139,7 +139,7 @@ Define first half (1..1143195) of chrR as ‘a’.
 Define second half (1143196..2286390) of chrR as ‘b’  
 Select colors for each homolog in test_hapmap_1. Choose 'green' and 'dark orange' to match example outputs.  
 
-Select “Finalize haplotype map.” button once it appears.
+Select **“Finalize haplotype map.”** button once it appears.
 
 ## Project 8: Generate novel haplotype map 2.
 
@@ -157,7 +157,7 @@ Define first half (1..1143195) of chrR as ‘a’.
 Define second half (1143196..2286390) of chrR as ‘b’  
 Select colors you for each homolog in test_hapmap_2. Choose 'blue' and 'yellow' to match example outputs.  
 
-Select “Add haplotype entry...” button once it appears.
+Select **“Add haplotype entry...”** button once it appears.
 
 Next strain: **test_WGseq_12353_vs_SC5314**
 
@@ -166,7 +166,7 @@ Define chr4 as all ‘b’.
 Define first third (1..396976) of chr5 as ‘a’.  
 Define second third (396977..793953) of chr5 as ‘b’.  
 
-Select “Finalize haplotype map.” button once it appears.
+Select **“Finalize haplotype map.”** button once it appears.
 
 ## Project 9: Test novel haplotype map 1.
 
