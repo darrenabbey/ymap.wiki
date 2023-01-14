@@ -35,7 +35,7 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 ## Project 2a: Illustrate CNV estimates and SNP density in parental dataset.
 
-Dataset Name: test_WGseq_SC5314  
+Dataset Name: test_WGseq_SC5314-s  
 Ploidy of experiment: 2.0  
 Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
@@ -52,7 +52,7 @@ Load one or two sequence files when prompted. These files should represent seque
 
 ## Project 2b: Illustrate CNV estimates and SNP density in parental dataset.
 
-Dataset Name: test_WGseq_SC5314  
+Dataset Name: test_WGseq_SC5314-p
 Ploidy of experiment: 2.0  
 Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
