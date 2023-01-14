@@ -40,7 +40,7 @@ Ploidy of experiment: 2.0
 Baseline ploidy: 2.0  
 Generate figure with annotations: Yes  
 Data type: Whole Genome NGS  
-Read type: "single-end reads”
+Read type: "single-end reads”  
 Reference genome: C_albicans_SC5314_vA21-s02-m09-r07  
 Haplotype map: [none defined]  
 Parental strain: [This strain is parental type]  
