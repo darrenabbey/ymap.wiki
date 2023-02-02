@@ -17,12 +17,12 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
   4. [Picard tools](http://broadinstitute.github.io/picard/index.html) 1.105: Oldest version available from Broad Institute is currently 1.120. I have not yet tested this or newer versions for compatability.
   5. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
   6. [Python 3] 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
-  6. [Numpy](http://www.numpy.org) 1.8.0:
-  7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-  8. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
+  7. [Numpy](http://www.numpy.org) 1.8.0:
+  8. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+  9. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
 
-9. Update [local_installed_programs.sh](../local_installed_programs.sh) to point to the above software.
-10. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
+10. Update [local_installed_programs.sh](../local_installed_programs.sh) to point to the above software.
+11. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz).
   1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
   2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
 
