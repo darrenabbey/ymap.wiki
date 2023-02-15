@@ -1,7 +1,5 @@
-Create a ".pepper.php" file in the YMAP root directory with a new one-time random string.
-\<\?php
-        $pepper = "[one-time random string]";
-\?\>
+Create a ".pepper.php" file in the YMAP root directory with a new one-time random string: 
+\<\?php $pepper = "[one-time random string]"; \?\>
 
 Ymap should work on any *nix environment. It may work on Windows, though it was not tested. The biggest problem seems to be samtools (which are not cross platform), but that perhaps can be [solved with Cygwin](http://azaleasays.com/2014/09/29/install-samtools-in-cygwin/).
 
