@@ -278,7 +278,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ## Project 14: examine corrected CNV estimates and LOH vs. novel haplotype map 1.
 
-Dependencies: [Project 9][Project 7][Project 5][Project 3]; [Project 11]
+Dependencies: [Project 7][Project 11]
 
 Dataset Name: **Project-14**  
 Description: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-1**  
@@ -298,7 +298,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 ## Project 15: examine corrected CNV estimates and LOH vs. novel haplotype map 2.
 
-Dependencies: [Project 10][Project 8][Project 5][Project 3]; [Project 11]
+Dependencies: [Project 8][Project 11]
 
 Dataset Name: **Project-15**  
 Description: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-2**  
