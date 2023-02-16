@@ -288,8 +288,8 @@ Generate figure with annotations: **Yes**
 Data type: **ddRADseq**  
 Read type: **TXT file**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r0**7  
-Haplotype map: **test_hapmap1**  
-Parental strain: **test_ddRADseq_SC5314**  
+Haplotype map: **Project-7**  
+Parental strain: **Project-11**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
@@ -308,8 +308,8 @@ Generate figure with annotations: **Yes**
 Data type: **ddRADseq**  
 Read type: **TXT file**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
-Haplotype map: **test_hapmap2**  
-Parental strain: **test_ddRADseq_SC5314**  
+Haplotype map: **Project-8**  
+Parental strain: **Project-11**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
