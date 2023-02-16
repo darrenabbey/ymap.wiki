@@ -178,7 +178,7 @@ Select **“Finalize haplotype map.”** button once it appears.
 
 ## Project 9: Test novel haplotype map 1.
 
-Dependencies: [Project 7][Project 5][Project 3]
+Dependencies: [Project 7]
 
 Dataset Name: **Project-9**  
 Description: **test_WGseq_12353_vs_hapmap_1**  
@@ -188,7 +188,7 @@ Generate figure with annotations: **Yes**
 Data type: **Whole Genome NGS**  
 Read type: **"paired-end reads”**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
-Haplotype map: **test_hapmap_1**  
+Haplotype map: **Project-7**  
 [Different selections for bias corrections.]  
 
 Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
@@ -197,7 +197,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 ## Project 10: Test novel haplotype map 2.
 
-Dependencies: [Project 8][Project 5][Project 3]
+Dependencies: [Project 8]
 
 Dataset Name: **Project-10**  
 Description: **test_WGseq_12353_vs_hapmap_2**  
@@ -207,7 +207,7 @@ Generate figure with annotations: **Yes**
 Data type: **Whole Genome NGS**  
 Read type: **"single-end reads”**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
-Haplotype map: **test_hapmap_2**  
+Haplotype map: **Project-8**  
 [Different selections for bias corrections.]  
 
 Load one sequence file when prompted. This file should represent sequencing data from haploid YJB12353.
