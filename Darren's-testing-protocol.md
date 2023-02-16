@@ -249,7 +249,7 @@ Data type: **ddRADseq**
 Read type: **TXT file**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
 Haplotype map: **[none defined]**  
-Parental strain: **test_ddRADseq_SC5314**  
+Parental strain: **Project-11**  
 [Different selections for bias corrections.]  
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
@@ -269,7 +269,7 @@ Data type: **ddRADseq**
 Read type: **TXT file**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
 Haplotype map: **C_albicans_SC5314_A21-s02-m09-r07**  
-Parental strain: **test_ddRADseq_SC5314**  
+Parental strain: **Project-11**  
 [Different selections for bias corrections.]
 
 Load ddRADseq TXT formatted data file for strain YJB11461.
