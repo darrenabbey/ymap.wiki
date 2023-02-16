@@ -105,7 +105,7 @@ Data type: **Whole Genome NGS**
 Read type: **"paired-end reads”**  
 Reference genome: **C_albicans_SC5314_vA21-s02-m09-r07**  
 Haplotype map: **[none defined]**  
-Parental strain: **test_WGseq_SC5314-p**  
+Parental strain: **Project-3**  
 [Different selections for bias corrections.]  
 
 Load two sequence files when prompted. These files should represent sequencing data from haploid YJB12353.
