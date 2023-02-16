@@ -131,14 +131,14 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 ## Project 7: Generate novel haplotype map 1
 
-Dependencies: [Project 5][Project 3]
+Dependencies: [Project 3][Project 5]
 
 Hapmap Name: **Project-7**  
 Description: **test_hapmap_1**  
 Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
 Construct a hapmap from **[one diploid]** strains.  
-Parental strain: **test_WGseq_SC5314-p**  
-First strain: **test_WGseq_12353_vs_SC5314**  
+Parental strain: **Project-3**  
+First strain: **Project-5**  
 
 Define chr1 as all ‘a’.  
 Define chr2 as all ‘b’  
