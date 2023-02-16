@@ -22,7 +22,7 @@ Note that some projects have dependencies as follows:
 
 ## Project 1
 
-Dataset Name: **Project-1**
+Dataset Name: **Project-1**  
 Description: **test_SnpCghArray_Ss2**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -40,7 +40,7 @@ Select "Add SnpCgh array data…” button and choose an array dataset.  The spe
 
 ## Project 2: Illustrate CNV estimates & SNP density in parental dataset, single-end reads.
 
-Dataset Name: **Project-2**
+Dataset Name: **Project-2**  
 Description: **test_WGseq_SC5314-s**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -58,8 +58,8 @@ Load one sequence file when prompted. This file should represent sequencing data
 
 ## Project 3: Illustrate CNV estimates & SNP density in parental dataset, paired-end reads.
 
-Dataset Name:  **Project-3**
-Description: **test_WGseq_SC5314-p**
+Dataset Name:  **Project-3**  
+Description: **test_WGseq_SC5314-p**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
 Generate figure with annotations: **Yes**  
@@ -76,7 +76,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 ## Project 4: Illustrate CNV estimates and SNP density in haploid derived from SC5314.
 
-Dataset Name: **Project-4**
+Dataset Name: **Project-4**  
 Description: **test_WGseq_12353**  
 Ploidy of experiment: **1.0**  
 Baseline ploidy: **1.0**  
@@ -96,7 +96,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 Dependencies: [Project 3]
 
-Dataset Name: **Project-4**
+Dataset Name: **Project-4**  
 Description: **test_WGseq_12353_vs_SC5314**  
 Ploidy of experiment: **1.0**  
 Baseline ploidy: **1.0**  
@@ -114,7 +114,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 ## Project 6: Illustrate CNV estimates and SNP density changes vs hapmap for SC5314.
 
-Dataset Name: **Project-6**
+Dataset Name: **Project-6**  
 Description: **test_WGseq_12353_vs_SC5314Hapmap**  
 Ploidy of experiment: **1.0**  
 Baseline ploidy: **1.0**  
@@ -133,7 +133,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 Dependencies: [Project 5][Project 3]
 
-Hapmap Name: **Project-7**
+Hapmap Name: **Project-7**  
 Description: **test_hapmap_1**  
 Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
 Construct a hapmap from **[one diploid]** strains.  
@@ -152,7 +152,7 @@ Select **“Finalize haplotype map.”** button once it appears.
 
 Dependencies: [Project 5][Project 3]
 
-Hapmap Name: **Project-8**
+Hapmap Name: **Project-8**  
 Description: **test_hapmap_2**  
 Reference Diploid Genome: **C_albicans_SC5314_vA21-s02-m-09-r07**  
 Construct a hapmap from **[one diploid]** strains.  
@@ -180,7 +180,7 @@ Select **“Finalize haplotype map.”** button once it appears.
 
 Dependencies: [Project 7][Project 5][Project 3]
 
-Dataset Name: **Project-9**
+Dataset Name: **Project-9**  
 Description: **test_WGseq_12353_vs_hapmap_1**  
 Ploidy of experiment: **1.0**  
 Baseline ploidy: **1.0**  
@@ -199,7 +199,7 @@ Load two sequence files when prompted. These files should represent sequencing d
 
 Dependencies: [Project 8][Project 5][Project 3]
 
-Dataset Name: **Project-10**
+Dataset Name: **Project-10**  
 Description: **test_WGseq_12353_vs_hapmap_2**  
 Ploidy of experiment: **1.0**  
 Baseline ploidy: **1.0**  
@@ -220,7 +220,7 @@ Load one sequence file when prompted. This file should represent sequencing data
 
 ## Project 11: setup reference dataset for normalization.
 
-Dataset Name: **Project-11**
+Dataset Name: **Project-11**  
 Description: **test_ddRADseq_SC5314**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -240,7 +240,7 @@ Load ddRADseq TXT formatted data file for reference strain SC5314.
 
 Dependencies: [Project 11]
 
-Dataset Name: **Project-12**
+Dataset Name: **Project-12**  
 Description: **test_ddRADseq_11461_vs_SC5314**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -260,7 +260,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 11]
 
-Dataset Name: **Project-13**
+Dataset Name: **Project-13**  
 Description: **test_ddRADseq_11461_vs_SC5314_and_hapmap**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -280,7 +280,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 9][Project 7][Project 5][Project 3]; [Project 11]
 
-Dataset Name: **Project-14**
+Dataset Name: **Project-14**  
 Description: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-1**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
@@ -300,7 +300,7 @@ Load ddRADseq TXT formatted data file for strain YJB11461.
 
 Dependencies: [Project 10][Project 8][Project 5][Project 3]; [Project 11]
 
-Dataset Name: **Project-15**
+Dataset Name: **Project-15**  
 Description: **test_ddRADseq_11461_vs_SC5314_and_novelHapmap-2**  
 Ploidy of experiment: **2.0**  
 Baseline ploidy: **2.0**  
