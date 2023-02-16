@@ -167,7 +167,7 @@ Select colors you for each homolog in test_hapmap_2. Choose 'blue' and 'yellow' 
 
 Select **“Add haplotype entry...”** button once it appears.
 
-Next strain: **test_WGseq_12353_vs_SC5314**
+Next strain: **Project-5**
 
 Define chr3 as all ‘a’.  
 Define chr4 as all ‘b’.  
