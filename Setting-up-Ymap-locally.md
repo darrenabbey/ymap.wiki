@@ -19,7 +19,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 6. Do the same for the ‘completion_times.log’ file in the root ymap directory.
 7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
-> 2. [samtools](http://samtools.sourceforge.net) 0.1.18: 
+> 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
 > 4. [Picard tools](http://broadinstitute.github.io/picard/index.html) 1.105: Oldest version available from Broad Institute is currently 1.120. I have not yet tested this or newer versions for compatability.
 > 5. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
