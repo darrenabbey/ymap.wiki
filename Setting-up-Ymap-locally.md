@@ -17,7 +17,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 2. Add write permissions for the group with the command: ‘chmod g+w users’.
 > 3. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
 6. Do the same for the ‘completion_times.log’ file in the root ymap directory.
-7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions are important - other versions may have slightly different behavior that will fail at runtime.
+7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available.
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
