@@ -326,11 +326,12 @@ Confirm that both projects are displayed in the lower active-area and that both 
 
 Dependencies: none.
 
-Install FASTA file for novel genome.
-Currently the genome upload/processing modules are broken.
+Install FASTA file for novel genome using the "Reference Genomes" tab in the user interface.
+The FASTA file can be raw with any of the several commonly used extensions, or it can be compressed into a .ZIP or .GZ archive.
+First select the FASTA file to upload. Once the upload is done, click the "Finalize" button to setup some basic information about the genome. When this is done, the genome will begin processing.
 
 ## Project 18: Install WGseq data associated with novel genome.
 
 Dependencies: [Project 17].
 
-Details to be determined...
+Find a sequence dataset appropriate to the novel genome you've just installed. Make a new project in the user interface, select your new genome, and upload the data for processing.
