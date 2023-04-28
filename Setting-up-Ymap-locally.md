@@ -21,7 +21,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
-> 4. [Picard tools](http://broadinstitute.github.io/picard/index.html) 1.105: Oldest version available from Broad Institute is currently 1.120. I have not yet tested this or newer versions for compatability.
+> 4. [Picard tools](http://broadinstitute.github.io/picard/index.html) : I'm currently running version 1.105. The oldest version available from Broad Institute is currently 1.120, which seems to be working for others.
 > 5. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
 > 6. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 7. [Numpy](http://www.numpy.org) 1.8.0:
