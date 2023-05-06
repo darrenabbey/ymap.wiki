@@ -12,8 +12,8 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 2. Install PHP-GD module for image processing.
 3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory.
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
-5. In Ymap’s directory, create a ‘users’ directory.
-> 1. Set the group of ‘users’ to _www (or whatever group Apache uses) with the command: ‘chown :_www users’.
+5. In Ymap’s directory, create a ‘users’ directory and a 'logs' directory:
+> 1. Run "chmod go+w " to make the directories writable by Apache.
 > 2. Add write permissions for the group with the command: ‘chmod g+w users’.
 > 3. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
 6. Do the same for the ‘completion_times.log’ file in the root ymap directory.
