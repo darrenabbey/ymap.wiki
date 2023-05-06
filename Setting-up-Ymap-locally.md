@@ -13,9 +13,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory.
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory and a 'logs' directory:
-> 1. Run "chmod go+w " to make the directories writable by Apache.
-> 2. Add write permissions for the group with the command: ‘chmod g+w users’.
-> 3. Add your own user to the _www group with the command: ‘sudo dseditgroup -o edit -a your_username -t user _www’.
+> 1. Run "chmod go+w " if needed to make the directories writable by Apache.
 6. Do the same for the ‘completion_times.log’ file in the root ymap directory.
 7. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available.
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
