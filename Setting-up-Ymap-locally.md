@@ -29,10 +29,11 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 9. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
 > 10. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work.
 8. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
-9. Browse to [http://localhost/index.php](http://localhost/index.php) (or where ever you chose to install) to use Ymap.
-10. Submit a new user request via the user interface.
-11. Via command-line, confirm your new user account by deleting the "locked.txt" file in the user directory (http://Ymap/users/[name]/)
-12. Via command-line, convert your user account to an admin account by creating an empty file called "super.txt" in the user directory. This account will be needed to confirm or reject later new user account requests.
-11. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz) using the "Reference Genomes" tab of the user interface.
+9. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
+10. Browse to [http://localhost/index.php](http://localhost/index.php) (or where ever you chose to install) to use Ymap.
+11. Submit a new user request via the user interface.
+12. Via command-line, confirm your new user account by deleting the "locked.txt" file in the user directory (http://Ymap/users/[name]/)
+13. Via command-line, convert your user account to an admin account by creating an empty file called "super.txt" in the user directory. This account will be needed to confirm or reject later new user account requests.
+14. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz) using the "Reference Genomes" tab of the user interface.
 > 1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
 > 2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
