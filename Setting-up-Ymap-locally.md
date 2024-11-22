@@ -23,7 +23,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 6. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 7. [Numpy](http://www.numpy.org) 1.8.0:
 > 8. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-> 9. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
+> > 9. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file.
 > 10. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. Octave, a matlab-compatible open source project, is reported to work well.
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
