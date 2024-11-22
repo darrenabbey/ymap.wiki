@@ -27,6 +27,8 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 10. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. **(Octave, a matlab-compatible open source project, is reported to work well but I have not tested it.)**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
+9. Edit ".pepper.php" to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes.
+> <?php $pepper = ""; ?>
 9. Browse to [http://localhost/index.php](http://localhost/index.php) (or where ever you chose to install) to use Ymap.
 10. Submit a new user request via the user interface.
 11. Via command-line, confirm your new user account by deleting the "locked.txt" file in the user directory (http://Ymap/users/[name]/)
