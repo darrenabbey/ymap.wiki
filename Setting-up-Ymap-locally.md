@@ -22,7 +22,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 5. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 6. [Numpy](http://www.numpy.org) 1.8.0:
 > 7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-> 8. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. **(Octave, a matlab-compatible open source project, is reported to work well but I have not tested it.)**
+> 8. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. **(Octave [with statistics package], a matlab-compatible open source project, is reported to work well but I have not tested it.)**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install!**
