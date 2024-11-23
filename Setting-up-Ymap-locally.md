@@ -18,13 +18,12 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
-> 4. [Picard tools](http://broadinstitute.github.io/picard/index.html) : I'm currently running version 1.105. The oldest version available from Broad Institute is currently 1.120, which seems to be working for others.
-> 5. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
-> 6. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
-> 7. [Numpy](http://www.numpy.org) 1.8.0:
-> 8. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-> > 9. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file. **(Abra2 is no longer actively used in YMAP.)**
-> 10. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. **(Octave, a matlab-compatible open source project, is reported to work well but I have not tested it.)**
+> 4. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
+> 5. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
+> 6. [Numpy](http://www.numpy.org) 1.8.0:
+> 7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
+> > 8. [Abra2](https://github.com/mozack/abra2) 2.24: [abra2-2.24.jar] is current most up-to-date version. This jar file is missing a file [libAbra.so]. The missing file can be found in [abra2-2.23.jar] file. **(Abra2 is no longer actively used in YMAP.)**
+> 9. [Matlab](http://matlab.com) : The version I have access to is 2014b, newer versions are likely to work. **(Octave, a matlab-compatible open source project, is reported to work well but I have not tested it.)**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install!**
