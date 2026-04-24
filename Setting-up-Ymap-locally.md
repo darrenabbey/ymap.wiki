@@ -33,5 +33,5 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 14. Via command-line, convert your user account to an admin account by creating an empty file called "admin.txt" in the user directory. This account will be needed to confirm or reject later new user account requests.
 15. Via command-line, convert your user account to a super admin account by creating an empty file called "super.txt" in the user directory. This account will be needed to review projects from other users.
 16. Install a [reference genome](http://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_version_A21-s02-m09-r08_chromosomes.fasta.gz) using the "Reference Genomes" tab of the user interface.
-> 1. Reference genomes should have the chromosomes marked (the linked file is Assembly 21 with the chromosomes marked). We currently don't support Assemblies that come with hapmaps, so Assembly 22 won't work.
+> 1. Reference genomes should have the chromosomes marked (the linked file is _Candida albicans_ Assembly 21 with the chromosomes marked). We currently don't support dipploid assemblies, so Assembly 22 won't work.
 > 2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
