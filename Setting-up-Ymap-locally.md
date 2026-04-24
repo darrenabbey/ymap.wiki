@@ -23,7 +23,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 8. [Matlab](http://matlab.com) : The version I had access to was 2014b, but newer versions are likely to work. **The "ymap_octave" branch strips out Matlab and replaces it with Octave. Octave packages "matgeom" and "statistics" must be installed. The ymap_octave branch is the actively supported branch, as I no longer have access to Matlab on my development server.**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
-9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install!**
+9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install! Make a backup of this file. If this file is lost or corrupted, you will be unable to access user accounts via the YMAP user interface.**
 > \<\?php $pepper = ""; \?\>
 
 10. Browse to [http://localhost/index.php](http://localhost/index.php) (or where ever you chose to install) to use Ymap.
