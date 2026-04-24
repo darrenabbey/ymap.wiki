@@ -16,7 +16,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.1.0: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
-> 4. [Seqtk](https://github.com/lh3/seqtk): Run ‘make’ in the source code directory.
+> 4. [Seqtk](https://github.com/lh3/seqtk): Install via github, then run ‘make’ in the source code directory. I'm currently running version 1.3-r106, but newer versions should work as well.
 > 5. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 6. [Numpy](http://www.numpy.org) 1.8.0:
 > 7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
