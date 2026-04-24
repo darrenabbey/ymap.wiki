@@ -24,7 +24,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install!**
-> \<\?php $pepper = ""; \?\> where the quotation marks contain a new one-time random string to be used as part of the password hash function.**
+> \<\?php $pepper = ""; \?\>
 
 10. Browse to [http://localhost/index.php](http://localhost/index.php) (or where ever you chose to install) to use Ymap.
 11. Submit a new user request via the user interface.
