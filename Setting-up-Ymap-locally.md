@@ -20,7 +20,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 5. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 6. [Numpy](http://www.numpy.org) 1.8.0:
 > 7. [PyPy](http://pypy.org) 2.5: Optional, if you want to use it make sure to set $python_exec in local_installed_programs.sh accordingly.
-> ~~8. [Matlab](http://matlab.com) : The version I had access to was 2014b, but newer versions are likely to work.~~
+>~~8. [Matlab](http://matlab.com) : The version I had access to was 2014b, but newer versions are likely to work.~~
 > 8. [Octave](https://octave.org/) : The "ymap_octave" branch replaces Matlab with Octave. Octave packages "matgeom" and "statistics" must be installed. I no longer have access to Matlab on my development server, so the ymap_octave branch is the actively supported branch
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
