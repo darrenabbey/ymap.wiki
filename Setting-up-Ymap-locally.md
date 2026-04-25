@@ -12,7 +12,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create a ‘users’ directory and a 'logs' directory:
 > 1. Run "chmod go+w " if needed to make the directories writable by Apache.
-6. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available.
+6. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available. These are the versions I am currently using.
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
 > 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
