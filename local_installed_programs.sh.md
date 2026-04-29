@@ -10,8 +10,6 @@ Below is a sample for the file:
 
 	bowtie2Directory=$userProgramsLocation"bowtie2-2.1.0/";
 	java7Directory="/Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home/jre/bin/";
-	picardDirectory=$userProgramsLocation"picard-1.105/dist/";
-	seqtkDirectory="/Users/bermanlab/dev/seqtk/";
 
 	samtools_exec="/usr/local/bin/samtools"
 	matlab_exec="/Applications/MATLAB_R2014b.app/bin/matlab"
