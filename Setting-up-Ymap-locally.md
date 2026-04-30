@@ -31,4 +31,4 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 15. Via command-line, convert your user account to a super admin account by creating an empty file called "super.txt" in the user directory. This account will be needed to review projects from other users.
 16. Install a [reference genome](https://www.candidagenome.org/download/sequence/C_albicans_SC5314/Assembly21/current/C_albicans_SC5314_A21_current_chromosomes.fasta.gz) using the "Reference Genomes" tab of the user interface.
 > 1. YMAP currently doesn't support diploid assemblies.
-> 2. Deselect the mtDNA from the chromosomes to process, otherwise it will cause errors down the line.
+> 2. Deselect the mtDNA from the chromosomes to process. Usually, this element is too small to be usefully presented in the standard figures.
