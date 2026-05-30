@@ -4,7 +4,7 @@ This document is in process, and will include many changes in installation that 
 -------------------------------------------------------------------------------------------------------------
 
 New dependency: TIV (https://github.com/stefanhaustein/TerminalImageViewer)
-* For image preview in commandline admin interface.
+* For image preview in commandline admin interface.<br>
 New dependency: Fadso (https://github.com/hkuwahara/sleaping)
 * For FASTQ subsampling to have more predictable memory utilization.
 
