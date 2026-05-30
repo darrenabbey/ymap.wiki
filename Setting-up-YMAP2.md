@@ -3,6 +3,9 @@ This install guide is for branch "ymap2_octave".
 This document is in process, and will include many changes in installation that are not documented here now.
 -------------------------------------------------------------------------------------------------------------
 
+New dependency: Fadso (https://github.com/hkuwahara/sleaping)
+
+
 
 For a multi-user environment, assign at least one account as admin by placing an empty file "**super.txt**" in the user directory. This account will have an additional tab in the user interface, for approving new account registration.
 
