@@ -1,3 +1,6 @@
+This install guide is for branch "ymap_octave".
+===============================================
+
 For a multi-user environment, assign at least one account as admin by placing an empty file "**super.txt**" in the user directory. This account will have an additional tab in the user interface, for approving new account registration.
 
 ***
