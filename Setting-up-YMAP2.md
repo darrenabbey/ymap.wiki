@@ -4,8 +4,8 @@ This document is in process, and will include many changes in installation that 
 -------------------------------------------------------------------------------------------------------------
 
 New dependencyies
-*TIV (https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
-*Fadso (https://github.com/hkuwahara/sleaping) for FASTQ subsampling to have more predictable memory utilization.
+* TIV (https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
+* Fadso (https://github.com/hkuwahara/sleaping) for FASTQ subsampling to have more predictable memory utilization.
 
 
 For a multi-user environment, assign at least one account as admin by placing an empty file "**super.txt**" in the user directory. This account will have an additional tab in the user interface, for approving new account registration.
