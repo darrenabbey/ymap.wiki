@@ -26,9 +26,8 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 6. Install the following software. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available. These are the versions I am currently using.
 > 1. [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: 
 > 2. [samtools](http://samtools.sourceforge.net) 1.13: 
-> 3. [OpenJDK](https://www.openlogic.com/openjdk-downloads) 8: Version of JDK from Oracle will likely also work, but I have not tested currently.
-> 4. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
-> 5. [Octave](https://octave.org/) : I no longer have access to Matlab, so the actively maintained branch is now "ymap_octave". **Octave packages "matgeom" and "statistics" must be installed.**
+> 3. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
+> 4. [Octave](https://octave.org/) : I no longer have access to Matlab, so the actively maintained branch is now "ymap_octave". **Octave packages "matgeom" and "statistics" must be installed.**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
 8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install! Make a backup of this file. If this file is lost or corrupted, you will be unable to access user accounts via the YMAP user interface.**
