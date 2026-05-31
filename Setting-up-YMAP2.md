@@ -29,7 +29,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 3. [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported, so Ymap has been migrated to Python 3.
 > 4. [Octave](https://octave.org/) : I no longer have access to Matlab, so the actively maintained branch is now "ymap_octave". **Octave packages "matgeom" and "statistics" must be installed.**
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
-8. Copy [config_template.sh](../) to active copy named [config.sh](../) and update contents as desired.
+8. Run the installe_YMAP command in the YMAP commandline tool ("bash YMAPcl.sh install_YMAP"). This sets up the YMAP daemon that manages the data processing queue and it localizes a few settings files.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install! Make a backup of this file. If this file is lost or corrupted, you will be unable to access user accounts via the YMAP user interface.**
 > \<\?php $pepper = ""; \?\>
 
