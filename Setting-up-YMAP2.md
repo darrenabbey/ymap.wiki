@@ -30,7 +30,7 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 > 1. Run "chmod go+w " if needed to make the directories writable by Apache.
 6. Install the dependencies. Note that later you will need to reference them in the scripts (see the following point), so you may want to install them into a single directory (especially if you don't have root on the machine). Versions may or may not be important - I have not been able to test all versions that you might find available. These are the versions I am currently using.
 7. Copy [local_installed_programs_template.sh](../) to active copy named [local_installed_programs.sh](../) and update to point to the above software.
-8. Run the installe_YMAP command in the YMAP commandline tool ("bash YMAPcl.sh install_YMAP"). This sets up the YMAP daemon that manages the data processing queue and it localizes a few settings files.
+8. Run the installe_YMAP command in the YMAP commandline tool ("bash YMAPcli.sh install_YMAP"). This sets up the YMAP daemon that manages the data processing queue and it localizes a few settings files.
 9. Create ".pepper.php" in the ymap root directory to include the following, then fill in the double-quotes with a long string of random characters to add complexity to password hashes. It is a security risk to skip this step, leading to password hashes that can easily be cracked. **Do not change this string after initially setting up your YMAP install! Make a backup of this file. If this file is lost or corrupted, you will be unable to access user accounts via the YMAP user interface.**
 > \<\?php $pepper = ""; \?\>
 
