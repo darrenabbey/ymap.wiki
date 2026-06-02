@@ -12,6 +12,7 @@ Dependencies:
 * [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. Ymap has been migrated to Python 3.
 * [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
 * Apache 2.4.52:
+* PHP 8.1.2: Install PHP-GD module is required for image processing.
 
 
 ***
