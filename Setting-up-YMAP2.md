@@ -6,6 +6,7 @@ This document is in process, and will include many changes in installation that 
 New dependencies:
 * TIV (https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
 * Fadso (https://github.com/hkuwahara/sleaping) for FASTQ subsampling to have more predictable memory utilization.
+* pigz (parallel implementation of gz) should be available from your Linux repository.
 
 
 ***
