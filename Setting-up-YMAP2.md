@@ -14,7 +14,7 @@ Dependencies:
 
 
 ***
-For a multi-user environment, assign at least one account as admin by placing an empty file "**super.txt**" in the user directory. This account will have an additional tab in the user interface, for approving new account registration.
+For a multi-user environment, assign at least one account as admin by placing empty files "**admin.txt**" "**super.txt**" in the user directory. This account will have additional tabs in the user interface, for approving new account registration and watching for failed jobs that may require code updates.
 
 ***
 
