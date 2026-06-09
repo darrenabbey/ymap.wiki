@@ -17,7 +17,7 @@ octave:3> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Fo
 * [samtools](http://samtools.sourceforge.net/) 1.13:
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
 * [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
->  Install into YMAP root directory using 'sudo wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
+>  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
 * pigz (parallel implementation of gz):
 
 Optional Dependency:
