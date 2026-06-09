@@ -12,6 +12,7 @@ Dependencies (should all be available from your linux repository):
 * [samtools](http://samtools.sourceforge.net/) 1.13:
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106:
 * pigz (parallel implementation of gz):
+
 Optional Dependency:
 * optional: [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
 
