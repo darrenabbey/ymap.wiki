@@ -14,7 +14,7 @@ Dependencies (should all be available from your linux repository):
 * pigz (parallel implementation of gz):
 
 Optional Dependency:
-* optional: [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
+* optional: [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.
 
 
 ***
