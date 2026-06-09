@@ -11,7 +11,7 @@ Dependencies (should all be available from your linux repository):
 > Depending on the version of Octave installed from your repo, you may have to install older versions of the packages.
 octave:1> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
 octave:2> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"
-octave:3> pkg install "https://downloads.sourceforge.net/project/octave/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"
+octave:3> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz/download"
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
 * [samtools](http://samtools.sourceforge.net/) 1.13:
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
