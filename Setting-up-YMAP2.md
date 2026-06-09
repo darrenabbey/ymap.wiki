@@ -3,16 +3,17 @@ This install guide is for branch "ymap2_octave".
 This document is in process, and will include many changes in installation that are not documented here now.
 -------------------------------------------------------------------------------------------------------------
 
-Dependencies:
-* [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
-* [Fadso](https://github.com/hkuwahara/sleaping) for FASTQ subsampling to have more predictable memory utilization.
-* pigz (parallel implementation of gz) should be available from your Linux repository.
-* [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
-* [samtools](http://samtools.sourceforge.net/) 1.13:
-* [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. Ymap has been migrated to Python 3.
-* [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
+Dependencies (should all be available from your linux repository):
 * Apache 2.4.52:
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
+* [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. Ymap has been migrated to Python 3.
+* [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
+* [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
+* [samtools](http://samtools.sourceforge.net/) 1.13:
+* [seqtk](https://github.com/lh3/seqtk) 1.3-r106:
+* pigz (parallel implementation of gz):
+Optional Dependency:
+* optional: [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in commandline admin interface.<br>
 
 
 ***
