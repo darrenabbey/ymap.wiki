@@ -8,7 +8,7 @@ Dependencies (should all be available from your linux repository):
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
 * [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. YMAP has been migrated to Python 3.
 * [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
-> octave:8> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"
+> octave:8> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
 > octave:8> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
 * [samtools](http://samtools.sourceforge.net/) 1.13:
