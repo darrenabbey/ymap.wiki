@@ -4,9 +4,9 @@ This document is in process, and will include many changes in installation that 
 -------------------------------------------------------------------------------------------------------------
 
 Dependencies (should all be available from your linux repository):
-* Apache 2.4.52:
+* Apache 2.4.52: Install with PHP module.
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
-* [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. Ymap has been migrated to Python 3.
+* [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. YMAP has been migrated to Python 3.
 * [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
 * [samtools](http://samtools.sourceforge.net/) 1.13:
@@ -26,7 +26,6 @@ Ymap should work on any *nix environment. It may work on Windows, though it was 
 
 1. Install and set up Apache. Run Apache with the basic configuration to make sure it works with [http://localhost/](http://localhost/). (On Mac, steps 1-3 are documented [here](http://jason.pureconcepts.net/2014/11/install-apache-php-mysql-mac-os-x-yosemite/) for Yosemite and [here](http://jason.pureconcepts.net/2012/10/install-apache-php-mysql-mac-os-x/) for previous versions.)
 2. Set up the [PHP](https://www.php.net/) plugin for Apache. Test it with (for example) the phpinfo() call.
-3. In httpd.conf set the DocumentRoot and Directory settings to point to Ymap’s directory.
 4. In php.ini, set the [date.timezone](http://php.net/manual/en/datetime.configuration.php#ini.date.timezone), otherwise there will be a lot of junk errors regarding it in Apache’s error log.
 5. In Ymap’s directory, create the following directories: ‘users’, 'logs', 'queue'.
 > 1. Run "chmod go+w " if needed to make the directories writable by Apache.
