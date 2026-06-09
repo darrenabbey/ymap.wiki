@@ -10,8 +10,8 @@ Dependencies (should all be available from your linux repository):
 * [Octave](https://octave.org/) : Octave packages "matgeom" and "statistics" must be installed.
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
 * [samtools](http://samtools.sourceforge.net/) 1.13:
-* [seqtk](https://github.com/lh3/seqtk) 1.3-r106:
-* [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/) :
+* [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
+* [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
 >  Install into YMAP root directory using 'sudo wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
 * pigz (parallel implementation of gz):
 
