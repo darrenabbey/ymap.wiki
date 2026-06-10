@@ -21,7 +21,7 @@ octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 * pigz (parallel implementation of gz):
 
 Optional Dependency:
-* [tiv](https://github.com/stefanhaustein/TerminalImageViewer) for image preview in command-line admin interface.
+* [tiv](https://github.com/stefanhaustein/TerminalImageViewer): Used for image preview in command-line admin interface.
 
 
 ***
