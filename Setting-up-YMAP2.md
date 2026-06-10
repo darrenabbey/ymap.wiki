@@ -13,8 +13,8 @@ octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
 octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br>
 (This version of the matgeom package will throw a warning due to an unused script not being found. This can be ignored for YMAP.)
-* [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
-* [samtools](http://samtools.sourceforge.net/) 1.13:
+* [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: Used to align sequence reads to reference genome.
+* [samtools](http://samtools.sourceforge.net/) 1.13: Used for various SAM/BAM file handling steps.
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
 * [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
 >  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
