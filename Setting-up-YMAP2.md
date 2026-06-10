@@ -9,9 +9,9 @@ Dependencies (should all be available from your linux repository):
 * [Python](https://www.python.org/downloads/) 3.5.2: Python 2 is no longer officially supported. YMAP has been migrated to Python 3.
 * [Octave](https://octave.org/) : Octave packages "io", "matgeom", and "statistics" must be installed.
 > Depending on the version of Octave installed from your repo, you may have to install older versions of the packages, such as:
-octave:1> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
-octave:2> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
-octave:3> pkg install "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br>
+octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
+octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
+octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br>
 (This version of the matgeom package will throw a warning due to an unused script not being found. This can be ignored for YMAP.)
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4:
 * [samtools](http://samtools.sourceforge.net/) 1.13:
