@@ -16,11 +16,12 @@ octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: Used to align sequence reads to reference genome.
 * [samtools](http://samtools.sourceforge.net/) 1.13: Used for various SAM/BAM file handling steps.
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
-* [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
->  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
 * [pigz](): A parallel implementation of gz.
 * [zip]():
 * [timg](): Used for image preview in command-line admin interface.
+This dependency isn't in the standard repository:
+* [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
+>  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
 
 
 ***
