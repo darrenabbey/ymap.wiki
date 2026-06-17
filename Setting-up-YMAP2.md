@@ -3,7 +3,7 @@ This install guide is for branch "ymap2_octave".
 This document is in process, and will include many changes in installation that are not documented here now.
 -------------------------------------------------------------------------------------------------------------
 
-Dependencies (should all be available from your linux repository):
+These dependencies should all be available from your linux repository:
 * Apache 2.4.52: Install with PHP module.
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
 * [Python](https://www.python.org/downloads/) 3.5.2: YMAP has been migrated to Python 3.
