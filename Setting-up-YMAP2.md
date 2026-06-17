@@ -20,7 +20,7 @@ octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 >  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
 * [pigz](): A parallel implementation of gz.
 * [zip]():
-* [timg]: Used for image preview in command-line admin interface.
+* [timg](): Used for image preview in command-line admin interface.
 
 
 ***
