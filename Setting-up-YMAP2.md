@@ -18,7 +18,7 @@ octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 * [seqtk](https://github.com/lh3/seqtk) 1.3-r106: Used to downsample overly large sequence datasets.
 * [pigz](): A parallel implementation of gz.
 * [zip]():
-* [timg](): Used for image preview in command-line admin interface.
+* [timg](): Used for image preview in command-line admin interface.<br>
 This dependency isn't in the standard repository:
 * [wigToBigWig](https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/): Used for generating reference genome figures.
 >  Install into YMAP root directory using 'wget https://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/wigToBigWig' or similar.
