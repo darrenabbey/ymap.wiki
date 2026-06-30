@@ -8,11 +8,11 @@ These dependencies should all be available from your linux repository:
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
 * [Python](https://www.python.org/downloads/) 3.5.2: YMAP has been migrated to Python 3.
 * [Octave](https://octave.org/) : Octave packages "io", "matgeom", "statistics", and "image" must be installed using the -global flag.
-> Depending on the version of Octave installed from your repo, you may have to install older versions of the packages, such as:<br>
-octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
-octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
-octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br>
-(This version of the matgeom package will throw a warning due to an unused script not being found. This can be ignored for YMAP.)<br>
+> Depending on the version of Octave installed from your repo, you may have to install older versions of the packages, such as:<br><br>
+octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br><br>
+octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br><br>
+octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br><br>
+(This version of the matgeom package will throw a warning due to an unused script not being found. This can be ignored for YMAP.)<br><br>
 octave:4> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/image-2.12.0.tar.gz"
 
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: Used to align sequence reads to reference genome.
