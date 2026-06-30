@@ -13,12 +13,9 @@ octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Oct
 octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
 octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/matgeom-1.2.4.tar.gz"<br>
 (This version of the matgeom package will throw a warning due to an unused script not being found. This can be ignored for YMAP.)
-octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
 
 
 octave:3> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/image-2.18.1.tar.gz"<br>
-
-
 
 
 * [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) 2.4.4: Used to align sequence reads to reference genome.
