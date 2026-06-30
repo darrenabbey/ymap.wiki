@@ -7,7 +7,7 @@ These dependencies should all be available from your linux repository:
 * Apache 2.4.52: Install with PHP module.
 * PHP 8.1.2: Install PHP-GD module is required for image processing.
 * [Python](https://www.python.org/downloads/) 3.5.2: YMAP has been migrated to Python 3.
-* [Octave](https://octave.org/) : Octave packages "io", "matgeom", and "statistics" must be installed using the -global flag.
+* [Octave](https://octave.org/) : Octave packages "io", "matgeom", "statistics", and "image" must be installed using the -global flag.
 > Depending on the version of Octave installed from your repo, you may have to install older versions of the packages, such as:<br>
 octave:1> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/io-2.7.1.tar.gz"<br>
 octave:2> pkg install -global "https://sourceforge.net/projects/octave/files/Octave%20Forge%20Packages/Individual%20Package%20Releases/statistics-1.4.3.tar.gz"<br>
